@@ -12,3 +12,6 @@ ad = "Ayşe"
 puan = 92.567
 print(f"{ad} sınavdan {puan:.1f} puan aldı.")
 # Çıktı: Ayşe sınavdan 92.6 puan aldı.
+```
+## Kaynak
+[Python Resmi Dokümantasyonu - Formatted String Literals](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals)
